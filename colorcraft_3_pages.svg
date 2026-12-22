@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3000" viewBox="0 0 1440 3000" role="img" aria-labelledby="title desc">
+<title id="title">ColorCraft — uch sahifali SVG UI dizayn</title>
+<desc id="desc">Bosh sahifa, palitra tafsilotlari va palitra yaratish/tahrirlash sahifalaridan iborat o‘zbekcha rang generatori interfeysi.</desc>
+<defs>
+  <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#2563EB"/><stop offset="1" stop-color="#4F46E5"/></linearGradient>
+  <linearGradient id="hero" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1D4ED8"/><stop offset="1" stop-color="#6366F1"/></linearGradient>
+  <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="8" stdDeviation="14" flood-color="#0F172A" flood-opacity=".08"/></filter>
+  <style>
+    text{font-family:Inter,"Segoe UI",Arial,sans-serif}
+    .dark{fill:#0F172A}.muted{fill:#64748B}.soft{fill:#94A3B8}
+    .h1{font-size:30px;font-weight:800;letter-spacing:-.6px}.h2{font-size:21px;font-weight:750}
+    .body{font-size:14px}.small{font-size:12px}.label{font-size:13px;font-weight:650}
+    .card{fill:#fff;stroke:#E5EAF2;stroke-width:1}
+    .btn{fill:url(#blue)}.white{fill:#fff}
+  </style>
+</defs>
+<rect width="1440" height="3000" fill="#F6F8FC"/>
+
+<!-- PAGE 1: HOME -->
+<g transform="translate(0 0)">
+  <rect width="1440" height="1000" fill="#F6F8FC"/>
+  <rect width="250" height="1000" fill="#fff"/><path d="M249 0V1000" stroke="#E8EEF6"/>
+  <rect x="28" y="28" width="42" height="42" rx="13" fill="url(#blue)"/>
+  <path d="M40 49l9-12 10 12-10 12z" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="82" y="48" font-size="20" font-weight="800" class="dark">ColorCraft</text><text x="82" y="64" font-size="9" letter-spacing="1.3" class="soft">RANGLAR LABORATORIYASI</text>
+  <text x="28" y="124" class="small soft" font-weight="700" letter-spacing="1.3">ASOSIY MENYU</text>
+  <rect x="16" y="143" width="218" height="46" rx="12" fill="#EFF6FF"/><rect x="16" y="143" width="3" height="46" rx="2" fill="#2563EB"/>
+  <rect x="32" y="158" width="15" height="15" rx="4" fill="#2563EB"/><text x="58" y="172" class="label" fill="#1D4ED8">Bosh sahifa</text>
+  <circle cx="39" cy="220" r="8" fill="none" stroke="#94A3B8" stroke-width="1.8"/><text x="58" y="225" class="body" fill="#475569">Palitralar</text>
+  <path d="M32 267l7-7 7 7-7 7z" fill="none" stroke="#94A3B8" stroke-width="1.8"/><text x="58" y="272" class="body" fill="#475569">Gradient yaratish</text>
+  <path d="M32 313h15v15H32zM36 309h15v15" fill="none" stroke="#94A3B8" stroke-width="1.7"/><text x="58" y="325" class="body" fill="#475569">Sevimlilar</text>
+  <text x="28" y="390" class="small soft" font-weight="700" letter-spacing="1.3">SHAXSIY</text>
+  <circle cx="39" cy="427" r="8" fill="none" stroke="#94A3B8" stroke-width="1.8"/><text x="58" y="432" class="body" fill="#475569">So‘nggi palitralar</text>
+  <rect x="27" y="866" width="196" height="102" rx="16" fill="#F8FAFC" stroke="#E8EEF6"/>
+  <text x="42" y="895" class="label" fill="#334155">Yordam kerakmi?</text><text x="42" y="921" class="small muted">Ranglar bilan ishlashni</text><text x="42" y="938" class="small muted">oson boshlang.</text><text x="42" y="957" class="small" fill="#2563EB" font-weight="700">Qo‘llanmani ko‘rish →</text>
+  <text x="286" y="45" class="small soft">Bosh sahifa</text><text x="286" y="115" class="h1 dark">Ranglar olamiga xush kelibsiz!</text><text x="286" y="145" class="body muted">G‘oyalaringiz uchun mukammal rang uyg‘unligini yarating.</text>
+  <rect x="1170" y="22" width="132" height="42" rx="12" class="card"/><text x="1195" y="48" class="small" fill="#475569">☼  Ko‘rinish</text>
+  <rect x="286" y="178" width="1116" height="170" rx="22" fill="url(#hero)" filter="url(#shadow)"/>
+  <text x="322" y="222" font-size="12" font-weight="700" letter-spacing="1.5" fill="#BFDBFE">IJODIYATINGIZNI BOSHLANG</text>
+  <text x="322" y="260" font-size="29" font-weight="800" fill="#fff">Mukammal palitrani yarating</text><text x="322" y="286" class="body" fill="#DBEAFE">Bir tugma orqali yangi ranglar uyg‘unligini kashf eting.</text>
+  <rect x="322" y="304" width="188" height="42" rx="12" fill="#fff"/><text x="346" y="330" class="label" fill="#1D4ED8">⟳  Palitra yaratish</text>
+  <text x="286" y="405" class="h2 dark">Sizning palitrangiz</text><text x="286" y="430" class="body muted">Ranglarni almashtiring, qulflang yoki kodini nusxalang.</text>
+  <rect x="1190" y="386" width="212" height="44" rx="12" class="btn"/><text x="1220" y="413" class="label white">＋  Yangi palitra</text>
+  <rect x="286" y="456" width="1116" height="276" rx="20" class="card" filter="url(#shadow)"/>
+  <g>
+    <rect x="306" y="476" width="207" height="166" rx="13" fill="#2563EB"/><rect x="518" y="476" width="207" height="166" rx="13" fill="#7C3AED"/><rect x="730" y="476" width="207" height="166" rx="13" fill="#EC4899"/><rect x="942" y="476" width="207" height="166" rx="13" fill="#F59E0B"/><rect x="1154" y="476" width="228" height="166" rx="13" fill="#14B8A6"/>
+    <g fill="#fff" font-size="16"><text x="482" y="506">♧</text><text x="694" y="506">♧</text><text x="906" y="506">♧</text><text x="1118" y="506">♧</text><text x="1351" y="506">♧</text></g>
+  </g>
+  <g class="label" fill="#334155"><text x="306" y="674">Moviy</text><text x="518" y="674">Binafsha</text><text x="730" y="674">Pushti</text><text x="942" y="674">Zarg‘aldoq</text><text x="1154" y="674">Yashil-ko‘k</text></g>
+  <g font-size="14" font-weight="750" class="dark"><text x="306" y="697">#2563EB</text><text x="518" y="697">#7C3AED</text><text x="730" y="697">#EC4899</text><text x="942" y="697">#F59E0B</text><text x="1154" y="697">#14B8A6</text></g>
+  <rect x="286" y="756" width="535" height="188" rx="18" class="card"/><text x="310" y="790" class="h2 dark">Tezkor amallar</text><text x="310" y="812" class="small muted">Palitrangiz bilan ishlashni davom ettiring.</text>
+  <g><rect x="310" y="835" width="150" height="76" rx="12" fill="#F8FAFC" stroke="#E8EEF6"/><text x="326" y="866" class="label dark">＋ Rang qo‘shish</text><text x="326" y="892" class="small soft">Yangi rang kiriting</text>
+  <rect x="470" y="835" width="150" height="76" rx="12" fill="#F8FAFC" stroke="#E8EEF6"/><text x="486" y="866" class="label dark">◇ Gradient</text><text x="486" y="892" class="small soft">O‘tish effekti</text>
+  <rect x="630" y="835" width="166" height="76" rx="12" fill="#F8FAFC" stroke="#E8EEF6"/><text x="646" y="866" class="label dark">☆ Sevimlilar</text><text x="646" y="892" class="small soft">Saqlangan palitralar</text></g>
+  <rect x="843" y="756" width="559" height="188" rx="18" class="card"/><text x="867" y="790" class="h2 dark">So‘nggi palitralar</text><text x="867" y="812" class="small muted">Yaqinda yaratgan rang uyg‘unliklaringiz.</text>
+  <g><rect x="867" y="836" width="94" height="47" rx="8" fill="#0EA5E9"/><rect x="961" y="836" width="94" height="47" fill="#6366F1"/><rect x="1055" y="836" width="94" height="47" fill="#A78BFA"/><rect x="1149" y="836" width="94" height="47" fill="#F472B6"/><rect x="1243" y="836" width="94" height="47" rx="8" fill="#FB7185"/></g>
+  <text x="867" y="907" class="label dark">Yozgi kayfiyat</text><text x="1337" y="907" text-anchor="end" class="small soft">Bugun, 14:32</text>
+  <text x="286" y="978" class="small soft">© 2026 ColorCraft</text><text x="1402" y="978" text-anchor="end" class="small soft">1 / 3 — Bosh sahifa</text>
+</g>
+
+<!-- PAGE 2: PALETTE DETAILS -->
+<g transform="translate(0 1000)">
+  <rect width="1440" height="1000" fill="#F6F8FC"/>
+  <rect width="250" height="1000" fill="#fff"/><path d="M249 0V1000" stroke="#E8EEF6"/>
+  <rect x="28" y="28" width="42" height="42" rx="13" fill="url(#blue)"/><path d="M40 49l9-12 10 12-10 12z" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="82" y="48" font-size="20" font-weight="800" class="dark">ColorCraft</text><text x="82" y="64" font-size="9" letter-spacing="1.3" class="soft">RANGLAR LABORATORIYASI</text>
+  <text x="28" y="124" class="small soft" font-weight="700" letter-spacing="1.3">ASOSIY MENYU</text>
+  <rect x="16" y="193" width="218" height="46" rx="12" fill="#EFF6FF"/><rect x="16" y="193" width="3" height="46" rx="2" fill="#2563EB"/><text x="58" y="222" class="label" fill="#1D4ED8">Palitralar</text>
+  <text x="58" y="172" class="body" fill="#475569">Bosh sahifa</text><text x="58" y="272" class="body" fill="#475569">Gradient yaratish</text><text x="58" y="325" class="body" fill="#475569">Sevimlilar</text>
+  <text x="286" y="45" class="small soft">Bosh sahifa  /  Palitralar  /  Tafsilotlar</text>
+  <text x="286" y="115" class="h1 dark">Palitra tafsilotlari</text><text x="286" y="145" class="body muted">Har bir rangni ko‘ring, kodini nusxalang va palitrani saqlang.</text>
+  <rect x="1190" y="92" width="212" height="44" rx="12" class="btn"/><text x="1220" y="119" class="label white">↓  CSS kodini olish</text>
+  <rect x="286" y="178" width="1116" height="94" rx="18" class="card"/>
+  <text x="312" y="215" class="h2 dark">Yozgi kayfiyat</text><text x="312" y="240" class="small muted">5 ta rang · 17-dekabr, 2026</text>
+  <rect x="1110" y="202" width="124" height="42" rx="11" fill="#F8FAFC" stroke="#E2E8F0"/><text x="1134" y="228" class="label" fill="#475569">☆ Sevimli</text>
+  <rect x="1246" y="202" width="132" height="42" rx="11" class="btn"/><text x="1268" y="228" class="label white">✎ Tahrirlash</text>
+  <rect x="286" y="294" width="1116" height="350" rx="20" class="card" filter="url(#shadow)"/>
+  <g>
+    <rect x="306" y="314" width="207" height="200" rx="13" fill="#2563EB"/><rect x="518" y="314" width="207" height="200" rx="13" fill="#7C3AED"/><rect x="730" y="314" width="207" height="200" rx="13" fill="#EC4899"/><rect x="942" y="314" width="207" height="200" rx="13" fill="#F59E0B"/><rect x="1154" y="314" width="228" height="200" rx="13" fill="#14B8A6"/>
+  </g>
+  <g font-size="13" font-weight="700" fill="#334155"><text x="306" y="546">Moviy</text><text x="518" y="546">Binafsha</text><text x="730" y="546">Pushti</text><text x="942" y="546">Zarg‘aldoq</text><text x="1154" y="546">Yashil-ko‘k</text></g>
+  <g font-size="14" font-weight="800" fill="#0F172A"><text x="306" y="570">#2563EB</text><text x="518" y="570">#7C3AED</text><text x="730" y="570">#EC4899</text><text x="942" y="570">#F59E0B</text><text x="1154" y="570">#14B8A6</text></g>
+  <g font-size="11" fill="#64748B"><text x="306" y="600">RGB 37, 99, 235</text><text x="518" y="600">RGB 124, 58, 237</text><text x="730" y="600">RGB 236, 72, 153</text><text x="942" y="600">RGB 245, 158, 11</text><text x="1154" y="600">RGB 20, 184, 166</text></g>
+  <g><rect x="470" y="612" width="30" height="22" rx="7" fill="#F1F5F9"/><rect x="682" y="612" width="30" height="22" rx="7" fill="#F1F5F9"/><rect x="894" y="612" width="30" height="22" rx="7" fill="#F1F5F9"/><rect x="1106" y="612" width="30" height="22" rx="7" fill="#F1F5F9"/><rect x="1349" y="612" width="30" height="22" rx="7" fill="#F1F5F9"/><g fill="#64748B" font-size="11"><text x="478" y="627">▢</text><text x="690" y="627">▢</text><text x="902" y="627">▢</text><text x="1114" y="627">▢</text><text x="1357" y="627">▢</text></g></g>
+  <rect x="286" y="666" width="540" height="256" rx="18" class="card"/><text x="312" y="706" class="h2 dark">Rang ma’lumotlari</text><text x="312" y="731" class="small muted">Tanlangan rang: Moviy</text>
+  <text x="312" y="775" class="small muted">HEX</text><rect x="312" y="787" width="220" height="44" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/><text x="330" y="815" class="label dark">#2563EB</text><text x="490" y="815" class="small" fill="#2563EB">Nusxalash</text>
+  <text x="558" y="775" class="small muted">RGB</text><rect x="558" y="787" width="240" height="44" rx="10" fill="#F8FAFC" stroke="#E2E8F0"/><text x="576" y="815" class="label dark">37, 99, 235</text>
+  <text x="312" y="870" class="small muted">HSL</text><text x="312" y="895" class="label dark">217°, 83%, 53%</text>
+  <rect x="848" y="666" width="554" height="256" rx="18" class="card"/><text x="874" y="706" class="h2 dark">CSS ko‘rinishi</text><text x="874" y="731" class="small muted">Loyihangizda ishlatish uchun tayyor kod.</text>
+  <rect x="874" y="754" width="502" height="128" rx="12" fill="#0F172A"/>
+  <text x="896" y="783" font-size="12" fill="#93C5FD">:root {</text><text x="914" y="808" font-size="12" fill="#E2E8F0">--rang-1: #2563EB;</text><text x="914" y="832" font-size="12" fill="#E2E8F0">--rang-2: #7C3AED;</text><text x="896" y="856" font-size="12" fill="#93C5FD">}</text>
+  <text x="286" y="978" class="small soft">© 2026 ColorCraft</text><text x="1402" y="978" text-anchor="end" class="small soft">2 / 3 — Palitra tafsilotlari</text>
+</g>
+
+<!-- PAGE 3: CREATE / EDIT -->
+<g transform="translate(0 2000)">
+  <rect width="1440" height="1000" fill="#F6F8FC"/>
+  <rect width="250" height="1000" fill="#fff"/><path d="M249 0V1000" stroke="#E8EEF6"/>
+  <rect x="28" y="28" width="42" height="42" rx="13" fill="url(#blue)"/><path d="M40 49l9-12 10 12-10 12z" fill="none" stroke="#fff" stroke-width="2"/>
+  <text x="82" y="48" font-size="20" font-weight="800" class="dark">ColorCraft</text><text x="82" y="64" font-size="9" letter-spacing="1.3" class="soft">RANGLAR LABORATORIYASI</text>
+  <text x="28" y="124" class="small soft" font-weight="700" letter-spacing="1.3">ASOSIY MENYU</text>
+  <text x="58" y="172" class="body" fill="#475569">Bosh sahifa</text><text x="58" y="225" class="body" fill="#475569">Palitralar</text>
+  <rect x="16" y="246" width="218" height="46" rx="12" fill="#EFF6FF"/><rect x="16" y="246" width="3" height="46" rx="2" fill="#2563EB"/><text x="58" y="275" class="label" fill="#1D4ED8">Palitra yaratish</text>
+  <text x="286" y="45" class="small soft">Bosh sahifa  /  Palitralar  /  Yaratish</text>
+  <text x="286" y="115" class="h1 dark">Yangi palitra yaratish</text><text x="286" y="145" class="body muted">O‘zingizga yoqqan ranglarni tanlang va palitrangizni saqlang.</text>
+  <rect x="286" y="178" width="690" height="714" rx="20" class="card" filter="url(#shadow)"/>
+  <text x="316" y="222" class="h2 dark">Palitra ma’lumotlari</text><text x="316" y="250" class="small muted">Palitrangizga nom bering va ranglarni belgilang.</text>
+  <text x="316" y="294" class="label" fill="#334155">Palitra nomi</text><rect x="316" y="309" width="630" height="50" rx="11" fill="#F8FAFC" stroke="#DCE4EF"/><text x="336" y="340" class="body soft">Masalan: Bahor ranglari</text>
+  <text x="316" y="405" class="label" fill="#334155">Ranglar</text><text x="946" y="405" text-anchor="end" class="small muted">5 ta rang</text>
+  <g>
+    <rect x="316" y="425" width="630" height="68" rx="12" fill="#F8FAFC" stroke="#E5EAF2"/><rect x="330" y="439" width="40" height="40" rx="9" fill="#2563EB"/><text x="386" y="453" class="label dark">Moviy</text><text x="386" y="475" class="small muted">#2563EB</text><text x="916" y="466" class="body muted">✎   ×</text>
+    <rect x="316" y="503" width="630" height="68" rx="12" fill="#F8FAFC" stroke="#E5EAF2"/><rect x="330" y="517" width="40" height="40" rx="9" fill="#7C3AED"/><text x="386" y="531" class="label dark">Binafsha</text><text x="386" y="553" class="small muted">#7C3AED</text><text x="916" y="544" class="body muted">✎   ×</text>
+    <rect x="316" y="581" width="630" height="68" rx="12" fill="#F8FAFC" stroke="#E5EAF2"/><rect x="330" y="595" width="40" height="40" rx="9" fill="#EC4899"/><text x="386" y="609" class="label dark">Pushti</text><text x="386" y="631" class="small muted">#EC4899</text><text x="916" y="622" class="body muted">✎   ×</text>
+  </g>
+  <rect x="316" y="667" width="630" height="48" rx="11" fill="#EFF6FF" stroke="#BFDBFE" stroke-dasharray="5 4"/><text x="544" y="697" class="label" fill="#2563EB">＋  Yana rang qo‘shish</text>
+  <text x="316" y="764" class="label" fill="#334155">Rang kodi (HEX)</text><rect x="316" y="779" width="290" height="48" rx="11" fill="#F8FAFC" stroke="#DCE4EF"/><text x="336" y="809" class="body muted">#RRGGBB</text>
+  <rect x="620" y="779" width="150" height="48" rx="11" fill="#F8FAFC" stroke="#DCE4EF"/><rect x="636" y="791" width="24" height="24" rx="6" fill="#2563EB"/><text x="670" y="809" class="small dark">Rang tanlash</text>
+  <rect x="316" y="846" width="145" height="42" rx="11" fill="url(#blue)"/><text x="345" y="873" class="label white">✓  Saqlash</text>
+  <rect x="472" y="846" width="126" height="42" rx="11" fill="#fff" stroke="#DCE4EF"/><text x="503" y="873" class="label" fill="#475569">Bekor qilish</text>
+  <rect x="1000" y="178" width="402" height="344" rx="20" class="card" filter="url(#shadow)"/>
+  <text x="1026" y="222" class="h2 dark">Jonli ko‘rinish</text><text x="1026" y="249" class="small muted">Palitrangiz qanday ko‘rinishini kuzating.</text>
+  <rect x="1026" y="274" width="350" height="116" rx="13" fill="#2563EB"/>
+  <rect x="1026" y="274" width="70" height="116" rx="13" fill="#2563EB"/><rect x="1096" y="274" width="70" height="116" fill="#7C3AED"/><rect x="1166" y="274" width="70" height="116" fill="#EC4899"/><rect x="1236" y="274" width="70" height="116" fill="#F59E0B"/><rect x="1306" y="274" width="70" height="116" rx="13" fill="#14B8A6"/>
+  <text x="1026" y="425" class="label dark">Palitra namunasi</text><text x="1026" y="449" class="small muted">5 rang · HEX format</text>
+  <rect x="1026" y="472" width="350" height="30" rx="8" fill="#EFF6FF"/><text x="1040" y="492" class="small" fill="#1D4ED8">Barcha ranglar tayyor</text>
+  <rect x="1000" y="544" width="402" height="348" rx="20" class="card"/>
+  <text x="1026" y="588" class="h2 dark">Foydali maslahat</text>
+  <circle cx="1044" cy="632" r="15" fill="#DBEAFE"/><text x="1044" y="637" text-anchor="middle" class="label" fill="#2563EB">1</text><text x="1070" y="628" class="label dark">Rang uyg‘unligini tanlang</text><text x="1070" y="650" class="small muted">Bir-biriga mos ranglardan foydalaning.</text>
+  <circle cx="1044" cy="700" r="15" fill="#EDE9FE"/><text x="1044" y="705" text-anchor="middle" class="label" fill="#7C3AED">2</text><text x="1070" y="696" class="label dark">HEX kodini tekshiring</text><text x="1070" y="718" class="small muted">Kod # belgisi bilan boshlanishi kerak.</text>
+  <circle cx="1044" cy="768" r="15" fill="#FCE7F3"/><text x="1044" y="773" text-anchor="middle" class="label" fill="#DB2777">3</text><text x="1070" y="764" class="label dark">Palitrani saqlang</text><text x="1070" y="786" class="small muted">Keyin istalgan vaqtda qayta foydalaning.</text>
+  <text x="286" y="978" class="small soft">© 2026 ColorCraft</text><text x="1402" y="978" text-anchor="end" class="small soft">3 / 3 — Yaratish va tahrirlash</text>
+</g>
+</svg>
